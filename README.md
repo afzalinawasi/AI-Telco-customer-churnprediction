@@ -201,7 +201,7 @@ A reload-validation check confirmed that:
 
 The Streamlit application extends the classification model into a decision-support tool for customer-service, marketing, and management teams.
 
-**Streamlit App link:** Click here 
+**Streamlit App link:** [Click here](https://ai-telco-customer-churnprediction.streamlit.app/) 
 
 
 **1. Customer prediction**
