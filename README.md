@@ -183,10 +183,13 @@ The final classification threshold remains fixed at:
 
 The project saves the following validated artifacts:
 
+```
 artifacts/
 ├── classification_model_comparison.csv
 ├── final_telco_churn_metadata.json
 └── final_telco_churn_pipeline.pkl
+
+```
 
 The saved pipeline contains both preprocessing and the fitted Logistic Regression classifier.
 
